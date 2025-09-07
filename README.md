@@ -1,5 +1,6 @@
 Joe's B Beauty Palace - A Premium Salon Website
 Live Demo: ![Click here to view the live website](https://joebeautysalon.netlify.app/)
+
 HomePage Screenshot: ![Joe Beauty Salon Homepage](https://imgur.com/a/kJJUsFp)
 
 About The Project
