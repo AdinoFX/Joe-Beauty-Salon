@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO and Social Sharing Meta Tags -->
+    <title>Joe's B Beauty Palace - Premier Salon in Calabar</title>
+    <meta name="description" content="Experience luxury and transformation at Joe's B Beauty Palace, Calabar's premier salon for hair, nails, and beauty. Book your appointment today and be pampered.">
+    <meta name="keywords" content="salon Calabar, beauty palace, hair braiding, nails, makeup, Joe's B Beauty Palace">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.joesbbeautypalace.com/">
+    <meta property="og:title" content="Joe's B Beauty Palace - Premier Salon in Calabar">
+    <meta property="og:description" content="Experience luxury and transformation at Calabar's premier salon.">
+    <meta property="og:image" content="images/social-preview.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.joesbbeautypalace.com/">
+    <meta property="twitter:title" content="Joe's B Beauty Palace - Premier Salon in Calabar">
+    <meta property="twitter:description" content="Experience luxury and transformation at Calabar's premier salon.">
+    <meta property="twitter:image" content="images/social-preview.jpg">
+
+    <!-- **** UPDATED: Added version number to bust cache **** -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
+    <link rel="manifest" href="/site.webmanifest?v=2">
+
+    <!-- Tailwind CSS & Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-purple': '#6D28D9',
+                        'brand-gold': '#FBBF24',
+                        'brand-dark': '#1F2937',
+                    },
+                    fontFamily: {
+                        'playfair': ['"Playfair Display"', 'serif'],
+                        'poppins': ['"Poppins"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-white text-brand-dark">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- **** UPDATED: Replaced text with image logo **** -->
+            <a href="index.html">
+                <img src="images/logo.png" alt="Joe's B Beauty Palace Logo" class="h-14 w-auto">
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-brand-purple font-semibold">Home</a>
+                <a href="services.html" class="text-gray-600 hover:text-brand-purple transition-colors">Services</a>
+                <a href="gallery.html" class="text-gray-600 hover:text-brand-purple transition-colors">Gallery</a>
+                <a href="about.html" class="text-gray-600 hover:text-brand-purple transition-colors">Our Team</a>
+                <a href="contact.html" class="text-gray-600 hover:text-brand-purple transition-colors">Contact</a>
+            </div>
+            <div class="hidden md:flex">
+                 <a href="https://wa.me/2348062150609?text=Hello!%20I'd%20like%20to%20book%20an%20appointment." target="_blank" class="bg-brand-purple hover:bg-purple-700 text-white font-bold py-2 px-6 rounded-full transition-transform transform hover:scale-105">
+                    Book Now
+                </a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-brand-dark hover:text-brand-purple focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-4">
+            <a href="index.html" class="block py-2 text-brand-purple font-semibold">Home</a>
+            <a href="services.html" class="block py-2 text-gray-600 hover:text-brand-purple">Services</a>
+            <a href="gallery.html" class="block py-2 text-gray-600 hover:text-brand-purple">Gallery</a>
+            <a href="about.html" class="block py-2 text-gray-600 hover:text-brand-purple">Our Team</a>
+            <a href="contact.html" class="block py-2 text-gray-600 hover:text-brand-purple">Contact</a>
+            <a href="https://wa.me/2348062150609?text=Hello!%20I'd%20like%20to%20book%20an%20appointment." target="_blank" class="mt-2 block w-full text-center bg-brand-purple hover:bg-purple-700 text-white font-bold py-3 px-6 rounded-full">
+                Book Now
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Slider Section -->
+        <section id="hero-slider" class="relative min-h-screen flex items-center justify-center text-center text-white">
+            <div class="absolute inset-0 bg-black bg-opacity-60 z-10"></div>
+            <div class="relative z-20 p-8 animate-on-scroll fade-in">
+                <h1 class="text-4xl md:text-6xl font-bold font-playfair leading-tight">
+                    Be Pampered. Be Beautiful.
+                </h1>
+                <p class="mt-6 text-lg md:text-xl max-w-2xl mx-auto">
+                    Welcome to Joe's B Beauty Palace, your personal sanctuary in Calabar for beauty and relaxation. Our mission is to deliver an exceptional experience that enhances both your physical appearance and your mental well-being.
+                </p>
+                <a href="services.html" class="mt-8 inline-block bg-brand-purple hover:bg-purple-700 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105">
+                    Explore Our Services
+                </a>
+            </div>
+        </section>
+        
+        <!-- Services Summary Section -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 animate-on-scroll fade-in">
+                    <h2 class="text-3xl font-bold font-playfair">Our Signature Services</h2>
+                    <p class="text-lg text-gray-600 mt-2">Crafted with passion, delivered with expertise.</p>
+                </div>
+                <div id="services-summary-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                     <!-- Skeleton Loaders -->
+                    <div class="bg-gray-100 p-8 rounded-lg animate-pulse h-96"></div>
+                    <div class="bg-gray-100 p-8 rounded-lg animate-pulse h-96"></div>
+                    <div class="bg-gray-100 p-8 rounded-lg animate-pulse h-96"></div>
+                </div>
+                <!-- **** NEW: View All Services Button **** -->
+                <div class="text-center mt-12 animate-on-scroll fade-in">
+                    <a href="services.html" class="bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105">
+                        View All Services
+                    </a>
+                </div>
+            </div>
+
+        <!-- "Why Choose Us" Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div class="animate-on-scroll slide-in-left">
+                    <img src="images/hero.jpg" alt="Stylish salon interior" class="rounded-lg shadow-2xl w-full">
+                </div>
+                <div class="animate-on-scroll slide-in-right">
+                    <h2 class="text-3xl font-bold font-playfair mb-4">Experience the<br>Palace Difference</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        We are more than just a salon; we are a destination. We blend artistry with relaxation to create an unforgettable experience, tailored just for you.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-star text-brand-gold text-xl mt-1"></i>
+                            <div class="ml-4">
+                                <h3 class="font-semibold text-lg">Expert Stylists</h3>
+                                <p class="text-gray-600">Our team consists of passionate, highly-skilled professionals dedicated to the latest techniques.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-gem text-brand-gold text-xl mt-1"></i>
+                            <div class="ml-4">
+                                <h3 class="font-semibold text-lg">Premium Products</h3>
+                                <p class="text-gray-600">We use only high-quality, trusted products to ensure the health and beauty of your hair and skin.</p>
+                            </div>
+                        </div>
+                         <div class="flex items-start">
+                            <i class="fas fa-heart text-brand-gold text-xl mt-1"></i>
+                            <div class="ml-4">
+                                <h3 class="font-semibold text-lg">Personalized Attention</h3>
+                                <p class="text-gray-600">Every service begins with a consultation to understand your unique needs and desires.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Gallery Preview Section -->
+        <section class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold font-playfair mb-12 animate-on-scroll fade-in">A Glimpse of Our Work</h2>
+                <!-- **** FIX: Replaced static images with a dynamic container **** -->
+                <div id="gallery-preview-container" class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <!-- Images will be dynamically inserted here -->
+                </div>
+                 <a href="gallery.html" class="mt-12 inline-block bg-gray-800 hover:bg-gray-900 text-white font-bold py-3 px-8 rounded-full transition-transform transform hover:scale-105">
+                    View Full Gallery
+                </a>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold font-playfair mb-12 animate-on-scroll fade-in">Kind Words From Our Clients</h2>
+                <div id="testimonials-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                     <!-- Skeleton Loaders -->
+                    <div class="bg-white p-8 rounded-lg animate-pulse h-48"></div>
+                    <div class="bg-white p-8 rounded-lg animate-pulse h-48"></div>
+                    <div class="bg-white p-8 rounded-lg animate-pulse h-48"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- About Column -->
+                <div>
+                    <h3 class="text-xl font-bold font-playfair mb-4">Joe's B<span class="text-brand-purple">.</span> Beauty Palace</h3>
+                    <p class="text-gray-400">Your sanctuary for beauty and relaxation in the heart of Calabar. ...making a world of beautiful people.</p>
+                </div>
+                <!-- Quick Links Column -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white">Our Team</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-white">Services</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-white">Gallery</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Contact Info Column -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Visit Us</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start"><i class="fas fa-map-marker-alt mt-1 mr-3 text-brand-purple"></i><span>343 Murtula Muhammed Highway, 8 Miles, Calabar</span></li>
+                        <li class="flex items-center"><i class="fas fa-phone-alt mr-3 text-brand-purple"></i><span>+234 806 215 0609</span></li>
+                        <li class="flex items-center"><i class="fas fa-envelope mr-3 text-brand-purple"></i><span>contact@joesbbeautypalace.com</span></li>
+                    </ul>
+                </div>
+                <!-- Social Media Column -->
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-2xl"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@josephsam02" target="_blank" class="text-gray-400 hover:text-white text-2xl"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-10 border-t border-gray-700 pt-6 text-center text-gray-500 text-sm">
+                <p>&copy; <span id="current-year"></span> Joe's B Beauty Palace. All Rights Reserved.</p>
+                <p>Designed & Developed by Ubongabasi Ebebe</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="hidden fixed bottom-6 right-6 bg-brand-purple text-white w-12 h-12 rounded-full shadow-lg hover:bg-purple-700 focus:outline-none z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- Scripts -->
+    <script src="js/hero-slider.js"></script>
+    <script src="js/gallery.js"></script> <!-- **** FIX: Added gallery.js script **** -->
+    <script src="js/services.js"></script>
+    <script src="js/testimonials.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+

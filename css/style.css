@@ -1,0 +1,83 @@
+/* Main Stylesheet for Joe's B Beauty Palace
+   - Base Styles
+   - Animation Styles
+   - Lightbox Styles
+   - Hero Slider Styles
+*/
+
+/* Base Styles */
+body { 
+    font-family: 'Poppins', sans-serif; 
+}
+
+/* Animation Styles */
+.animate-on-scroll {
+    opacity: 0;
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.animate-on-scroll.fade-in {
+    transform: translateY(20px);
+}
+.animate-on-scroll.slide-in-left {
+    transform: translateX(-50px);
+}
+.animate-on-scroll.slide-in-right {
+    transform: translateX(50px);
+}
+.animate-on-scroll.slide-in-up {
+    transform: translateY(50px);
+}
+.animate-on-scroll.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Lightbox Styles */
+#lightbox.hidden {
+    display: none;
+}
+#lightbox {
+    opacity: 0;
+    transition: opacity 300ms ease-in-out;
+}
+#lightbox.visible {
+    opacity: 1;
+}
+#lightbox-image {
+    transition: transform 300ms ease-in-out;
+    transform: scale(0.95);
+}
+#lightbox.visible #lightbox-image {
+    transform: scale(1);
+}
+
+/* Back to Top Button Styles */
+#back-to-top {
+  transition: opacity 0.3s, transform 0.3s;
+  opacity: 1;
+  transform: translateY(0);
+}
+#back-to-top.hidden {
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+}
+
+/* **** NEW: Hero Slider Styles **** */
+.hero-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out; /* Slow, elegant fade */
+    z-index: 1;
+}
+.hero-slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
